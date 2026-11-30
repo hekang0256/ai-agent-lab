@@ -1,0 +1,104 @@
+[
+  {
+    "query": "团队聚餐超标部分谁承担？",
+    "modes": {
+      "vector": [],
+      "bm25": [
+        {
+          "id": "P02:chunk:000",
+          "document_id": "P02",
+          "score": 8.553787,
+          "rrf_sources": []
+        }
+      ],
+      "hybrid": [
+        {
+          "id": "P02:chunk:000",
+          "document_id": "P02",
+          "score": 0.016393,
+          "rrf_sources": [
+            "bm25#1"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "query": "密码多少天更换一次？",
+    "modes": {
+      "vector": [
+        {
+          "id": "P09:chunk:000",
+          "document_id": "P09",
+          "score": 0.911018,
+          "rrf_sources": []
+        },
+        {
+          "id": "P08:chunk:000",
+          "document_id": "P08",
+          "score": 0.871551,
+          "rrf_sources": []
+        }
+      ],
+      "bm25": [
+        {
+          "id": "P08:chunk:000",
+          "document_id": "P08",
+          "score": 7.111099,
+          "rrf_sources": []
+        }
+      ],
+      "hybrid": [
+        {
+          "id": "P08:chunk:000",
+          "document_id": "P08",
+          "score": 0.032522,
+          "rrf_sources": [
+            "vector#2",
+            "bm25#1"
+          ]
+        },
+        {
+          "id": "P09:chunk:000",
+          "document_id": "P09",
+          "score": 0.016393,
+          "rrf_sources": [
+            "vector#1"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "query": "会议纪要如何保存？",
+    "modes": {
+      "vector": [
+        {
+          "id": "P13:chunk:000",
+          "document_id": "P13",
+          "score": 0.985206,
+          "rrf_sources": []
+        }
+      ],
+      "bm25": [
+        {
+          "id": "P13:chunk:000",
+          "document_id": "P13",
+          "score": 5.31742,
+          "rrf_sources": []
+        }
+      ],
+      "hybrid": [
+        {
+          "id": "P13:chunk:000",
+          "document_id": "P13",
+          "score": 0.032787,
+          "rrf_sources": [
+            "vector#1",
+            "bm25#1"
+          ]
+        }
+      ]
+    }
+  }
+]

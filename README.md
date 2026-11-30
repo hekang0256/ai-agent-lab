@@ -25,6 +25,7 @@ V1 LLM聊天 → V2 Structured Output → V3 文档解析 → V4 Embedding与搜
 | [week05/](week05/README.md) | 第5周：Embedding（向量与相似度、OpenAI 兼容 Embedding API、语义搜索与阈值拒答、FAQ 语义去重） |
 | [week06/](week06/README.md) | 第6周：Vector Search（pgvector、Top-K 与 Metadata Filter 下推、HNSW/IVFFlat 索引与 EXPLAIN、索引维护） |
 | [week07/](week07/README.md) | 第7周：基础 RAG（文档解析、Chunking、Retrieval、受约束生成、Citation、50 条问题集验收） |
+| [week08/](week08/README.md) | 第8周：Advanced RAG（BM25、Hybrid+RRF、Rerank、Query Rewrite、Multi Query、Parent-Child、消融评估） |
 
 ## 全局约定
 

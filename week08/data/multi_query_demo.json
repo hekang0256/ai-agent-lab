@@ -1,0 +1,93 @@
+[
+  {
+    "trace": {
+      "mode": "multi_query",
+      "original_query": "密码多久得换？",
+      "retrieval_query": "密码多久得换？ 密码更换期限 账号权限管理",
+      "queries": [
+        "密码多久得换？",
+        "密码多久得换？ 密码更换期限 账号权限管理",
+        "密码多久得换？ 对应的企业制度、条件和流程是什么？"
+      ],
+      "result_ids": [
+        "P09:chunk:000",
+        "P08:chunk:000"
+      ]
+    },
+    "results": [
+      {
+        "id": "P09:chunk:000",
+        "document_id": "P09",
+        "rrf_sources": [
+          "multi_1#1",
+          "multi_2#2",
+          "multi_3#1"
+        ]
+      },
+      {
+        "id": "P08:chunk:000",
+        "document_id": "P08",
+        "rrf_sources": [
+          "multi_1#2",
+          "multi_2#1",
+          "multi_3#2"
+        ]
+      }
+    ]
+  },
+  {
+    "trace": {
+      "mode": "multi_query",
+      "original_query": "聚餐超支怎么办？",
+      "retrieval_query": "聚餐超支怎么办？ 团队聚餐 费用报销 超标部分",
+      "queries": [
+        "聚餐超支怎么办？",
+        "聚餐超支怎么办？ 团队聚餐 费用报销 超标部分",
+        "聚餐超支怎么办？ 对应的企业制度、条件和流程是什么？"
+      ],
+      "result_ids": [
+        "P02:chunk:000",
+        "P01:chunk:000"
+      ]
+    },
+    "results": [
+      {
+        "id": "P02:chunk:000",
+        "document_id": "P02",
+        "rrf_sources": [
+          "multi_2#1"
+        ]
+      },
+      {
+        "id": "P01:chunk:000",
+        "document_id": "P01",
+        "rrf_sources": [
+          "multi_2#2"
+        ]
+      }
+    ]
+  },
+  {
+    "trace": {
+      "mode": "multi_query",
+      "original_query": "内网怎么连？",
+      "retrieval_query": "内网怎么连？",
+      "queries": [
+        "内网怎么连？",
+        "内网怎么连？ 对应的企业制度、条件和流程是什么？"
+      ],
+      "result_ids": [
+        "P09:chunk:000"
+      ]
+    },
+    "results": [
+      {
+        "id": "P09:chunk:000",
+        "document_id": "P09",
+        "rrf_sources": [
+          "multi_1#1"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "query": "会议纪要 归档",
+    "results": [
+      {
+        "id": "P13:chunk:000",
+        "document_id": "P13",
+        "score": 5.31741990967538
+      }
+    ]
+  },
+  {
+    "query": "VPN 服务器 权限",
+    "results": [
+      {
+        "id": "P09:chunk:000",
+        "document_id": "P09",
+        "score": 8.419712010077655
+      },
+      {
+        "id": "P08:chunk:000",
+        "document_id": "P08",
+        "score": 2.6130280760843236
+      }
+    ]
+  },
+  {
+    "query": "团队聚餐 超标",
+    "results": [
+      {
+        "id": "P02:chunk:000",
+        "document_id": "P02",
+        "score": 6.415340358489391
+      }
+    ]
+  },
+  {
+    "query": "今天中午吃什么",
+    "results": []
+  }
+]

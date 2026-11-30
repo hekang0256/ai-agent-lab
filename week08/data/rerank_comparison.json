@@ -1,0 +1,74 @@
+[
+  {
+    "query": "密码多少天更换一次？",
+    "before": [
+      "P08:chunk:000",
+      "P09:chunk:000"
+    ],
+    "after": [
+      "P08:chunk:000",
+      "P09:chunk:000"
+    ],
+    "scores": [
+      {
+        "id": "P08:chunk:000",
+        "score": 0.6699189141547681,
+        "before_rank": 1
+      },
+      {
+        "id": "P09:chunk:000",
+        "score": 0.0016393442622950822,
+        "before_rank": 2
+      }
+    ]
+  },
+  {
+    "query": "会议纪要如何保存？",
+    "before": [
+      "P13:chunk:000"
+    ],
+    "after": [
+      "P13:chunk:000"
+    ],
+    "scores": [
+      {
+        "id": "P13:chunk:000",
+        "score": 0.6699453551912568,
+        "before_rank": 1
+      }
+    ]
+  },
+  {
+    "query": "远程访问内网必须使用什么？",
+    "before": [
+      "P06:chunk:000",
+      "P09:chunk:000",
+      "P04:chunk:000",
+      "P02:chunk:000",
+      "P07:chunk:000",
+      "P03:chunk:000"
+    ],
+    "after": [
+      "P09:chunk:000",
+      "P06:chunk:000",
+      "P04:chunk:000"
+    ],
+    "scores": [
+      {
+        "id": "P09:chunk:000",
+        "score": 1.001639344262295,
+        "before_rank": 2
+      },
+      {
+        "id": "P06:chunk:000",
+        "score": 0.25322664584959664,
+        "before_rank": 1
+      },
+      {
+        "id": "P04:chunk:000",
+        "score": 0.25161290322580643,
+        "before_rank": 3
+      }
+    ]
+  }
+]

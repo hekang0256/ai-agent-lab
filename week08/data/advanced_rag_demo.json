@@ -1,0 +1,174 @@
+[
+  {
+    "query": "团队聚餐超标部分谁承担？",
+    "answer": "办公用品、团队聚餐等费用报销需在发生后三十天内提交，发票抬头必须为公司全称，超标部分自理。 [1]",
+    "retrieved": [
+      {
+        "chunk_id": "P02:chunk:000",
+        "document_id": "P02",
+        "title": "日常费用报销规定",
+        "score": 0.801639,
+        "text": "办公用品、团队聚餐等费用报销需在发生后三十天内提交，发票抬头必须为公司全称，超标部分自理。"
+      }
+    ],
+    "citations": [
+      {
+        "index": 1,
+        "chunk_id": "P02:chunk:000",
+        "document_id": "P02",
+        "title": "日常费用报销规定",
+        "source": "D:\\ai-agent-lab\\week08\\data\\docs\\policies.md",
+        "score": 0.8016393442622951,
+        "text": "办公用品、团队聚餐等费用报销需在发生后三十天内提交，发票抬头必须为公司全称，超标部分自理。"
+      }
+    ],
+    "refused": false,
+    "refusal_reason": null,
+    "citation_status": "ok",
+    "invalid_citation_indexes": [],
+    "model": "mock-rag-llm-v1",
+    "usage": {
+      "prompt_tokens": 284,
+      "completion_tokens": 46,
+      "total_tokens": 330
+    },
+    "latency_ms": 0.398,
+    "trace": {
+      "mode": "hybrid",
+      "original_query": "团队聚餐超标部分谁承担？",
+      "retrieval_query": "团队聚餐超标部分谁承担？",
+      "queries": [
+        "团队聚餐超标部分谁承担？"
+      ],
+      "rerank": {
+        "before": [
+          "P02:chunk:000"
+        ],
+        "after": [
+          "P02:chunk:000"
+        ]
+      },
+      "result_ids": [
+        "P02:chunk:000"
+      ]
+    }
+  },
+  {
+    "query": "密码多少天更换一次？",
+    "answer": "入职后开通邮箱与账号，密码每九十天更换一次，离职当天关闭全部权限。 [1]",
+    "retrieved": [
+      {
+        "chunk_id": "P08:chunk:000",
+        "document_id": "P08",
+        "title": "账号与权限管理",
+        "score": 0.669919,
+        "text": "入职后开通邮箱与账号，密码每九十天更换一次，离职当天关闭全部权限。"
+      },
+      {
+        "chunk_id": "P09:chunk:000",
+        "document_id": "P09",
+        "title": "VPN 与服务器使用",
+        "score": 0.001639,
+        "text": "远程访问内网必须使用公司 VPN，服务器操作需申请权限并留存操作日志。"
+      }
+    ],
+    "citations": [
+      {
+        "index": 1,
+        "chunk_id": "P08:chunk:000",
+        "document_id": "P08",
+        "title": "账号与权限管理",
+        "source": "D:\\ai-agent-lab\\week08\\data\\docs\\policies.md",
+        "score": 0.6699189141547681,
+        "text": "入职后开通邮箱与账号，密码每九十天更换一次，离职当天关闭全部权限。"
+      }
+    ],
+    "refused": false,
+    "refusal_reason": null,
+    "citation_status": "ok",
+    "invalid_citation_indexes": [],
+    "model": "mock-rag-llm-v1",
+    "usage": {
+      "prompt_tokens": 338,
+      "completion_tokens": 34,
+      "total_tokens": 372
+    },
+    "latency_ms": 0.137,
+    "trace": {
+      "mode": "hybrid",
+      "original_query": "密码多少天更换一次？",
+      "retrieval_query": "密码多少天更换一次？",
+      "queries": [
+        "密码多少天更换一次？"
+      ],
+      "rerank": {
+        "before": [
+          "P08:chunk:000",
+          "P09:chunk:000"
+        ],
+        "after": [
+          "P08:chunk:000",
+          "P09:chunk:000"
+        ]
+      },
+      "result_ids": [
+        "P08:chunk:000",
+        "P09:chunk:000"
+      ]
+    }
+  },
+  {
+    "query": "会议纪要如何保存？",
+    "answer": "会议室需提前预约，重要会议需输出纪要并归档保存。 [1]",
+    "retrieved": [
+      {
+        "chunk_id": "P13:chunk:000",
+        "document_id": "P13",
+        "title": "会议室与会议纪要",
+        "score": 0.669945,
+        "text": "会议室需提前预约，重要会议需输出纪要并归档保存。"
+      }
+    ],
+    "citations": [
+      {
+        "index": 1,
+        "chunk_id": "P13:chunk:000",
+        "document_id": "P13",
+        "title": "会议室与会议纪要",
+        "source": "D:\\ai-agent-lab\\week08\\data\\docs\\policies.md",
+        "score": 0.6699453551912568,
+        "text": "会议室需提前预约，重要会议需输出纪要并归档保存。"
+      }
+    ],
+    "refused": false,
+    "refusal_reason": null,
+    "citation_status": "ok",
+    "invalid_citation_indexes": [],
+    "model": "mock-rag-llm-v1",
+    "usage": {
+      "prompt_tokens": 260,
+      "completion_tokens": 25,
+      "total_tokens": 285
+    },
+    "latency_ms": 0.284,
+    "trace": {
+      "mode": "hybrid",
+      "original_query": "会议纪要如何保存？",
+      "retrieval_query": "会议纪要如何保存？",
+      "queries": [
+        "会议纪要如何保存？"
+      ],
+      "rerank": {
+        "before": [
+          "P13:chunk:000"
+        ],
+        "after": [
+          "P13:chunk:000"
+        ]
+      },
+      "result_ids": [
+        "P13:chunk:000"
+      ]
+    }
+  }
+]

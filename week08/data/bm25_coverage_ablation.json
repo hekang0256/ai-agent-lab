@@ -1,0 +1,14 @@
+{
+  "description": "同一 Mock 50 题上，加入 BM25 查询词覆盖率门槛前后的实测对照；保留负面结果，避免只展示调优后的分数。",
+  "before_min_coverage": {
+    "bm25": {"retrieval_recall": 1.0, "answer_keyword_accuracy": 1.0, "citation_accuracy": 1.0, "refusal_accuracy": 0.375, "overall_pass_rate": 0.9},
+    "hybrid": {"retrieval_recall": 1.0, "answer_keyword_accuracy": 0.9762, "citation_accuracy": 0.9762, "refusal_accuracy": 0.375, "overall_pass_rate": 0.88},
+    "hybrid_rerank": {"retrieval_recall": 1.0, "answer_keyword_accuracy": 1.0, "citation_accuracy": 1.0, "refusal_accuracy": 0.375, "overall_pass_rate": 0.9}
+  },
+  "after_min_coverage_0_5": {
+    "bm25": {"retrieval_recall": 0.9286, "answer_keyword_accuracy": 0.9286, "citation_accuracy": 0.9286, "refusal_accuracy": 1.0, "overall_pass_rate": 0.94},
+    "hybrid": {"retrieval_recall": 1.0, "answer_keyword_accuracy": 0.9762, "citation_accuracy": 0.9762, "refusal_accuracy": 1.0, "overall_pass_rate": 0.98},
+    "hybrid_rerank": {"retrieval_recall": 1.0, "answer_keyword_accuracy": 1.0, "citation_accuracy": 1.0, "refusal_accuracy": 1.0, "overall_pass_rate": 1.0}
+  },
+  "lesson": "BM25 正分不等于问题被覆盖。仅命中“公司”等泛词会诱发无关问题进入生成；覆盖率恢复拒答，但 BM25 单独使用也损失部分可答题，因此需要向量候选互补。"
+}
