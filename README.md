@@ -26,6 +26,7 @@ V1 LLM聊天 → V2 Structured Output → V3 文档解析 → V4 Embedding与搜
 | [week06/](week06/README.md) | 第6周：Vector Search（pgvector、Top-K 与 Metadata Filter 下推、HNSW/IVFFlat 索引与 EXPLAIN、索引维护） |
 | [week07/](week07/README.md) | 第7周：基础 RAG（文档解析、Chunking、Retrieval、受约束生成、Citation、50 条问题集验收） |
 | [week08/](week08/README.md) | 第8周：Advanced RAG（BM25、Hybrid+RRF、Rerank、Query Rewrite、Multi Query、Parent-Child、消融评估） |
+| [week09/](week09/README.md) | 第9周：企业知识库工程（多格式解析/OCR、清洗、Chunk策略、版本与增量索引、多知识库、多租户、ACL权限、Citation/Evidence/Audit、KB评估与Prompt越权测试） |
 
 ## 全局约定
 

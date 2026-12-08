@@ -1,0 +1,131 @@
+[
+  {
+    "kind": "docx",
+    "file": "data\\generated\\sample_policy.docx",
+    "documents": 1,
+    "items": [
+      {
+        "id": "sample_policy-1",
+        "title": "差旅报销细则",
+        "text_length": 86,
+        "category": "未分类",
+        "section": "差旅报销细则",
+        "metadata": {},
+        "preview": "员工出差前需提交差旅申请，注明目的地与预算。\n\n住宿标准\n\n一线城市每晚不超过600元，其他城市不超过400元。\n\n表格"
+      }
+    ]
+  },
+  {
+    "kind": "xlsx",
+    "file": "data\\generated\\sample_budget.xlsx",
+    "documents": 2,
+    "items": [
+      {
+        "id": "sample_budget-预算表",
+        "title": "sample_budget / 预算表",
+        "text_length": 56,
+        "category": "表格",
+        "section": null,
+        "metadata": {
+          "sheet": "预算表",
+          "row_count": 3
+        },
+        "preview": "项目 | 预算上限 | 负责人\nApollo | 500万 | Alice\nTitan | 300万 | Bob"
+      },
+      {
+        "id": "sample_budget-供应商",
+        "title": "sample_budget / 供应商",
+        "text_length": 17,
+        "category": "表格",
+        "section": null,
+        "metadata": {
+          "sheet": "供应商",
+          "row_count": 2
+        },
+        "preview": "供应商 | 评级\n星云科技 | A"
+      }
+    ]
+  },
+  {
+    "kind": "pptx",
+    "file": "data\\generated\\sample_roadmap.pptx",
+    "documents": 2,
+    "items": [
+      {
+        "id": "sample_roadmap-s1",
+        "title": "sample_roadmap（第1页）",
+        "text_length": 39,
+        "category": "演示",
+        "section": null,
+        "metadata": {
+          "slide": 1
+        },
+        "preview": "Widget 产品路线图\nQ1 权限升级\nQ2 智能分析助手\nQ3 私有化部署"
+      },
+      {
+        "id": "sample_roadmap-s2",
+        "title": "sample_roadmap（第2页）",
+        "text_length": 24,
+        "category": "演示",
+        "section": null,
+        "metadata": {
+          "slide": 2
+        },
+        "preview": "里程碑\n时间 | 目标\n3月 | 权限 Beta"
+      }
+    ]
+  },
+  {
+    "kind": "pdf",
+    "file": "data\\generated\\sample_security.pdf",
+    "documents": 2,
+    "items": [
+      {
+        "id": "sample_security-p1",
+        "title": "sample_security（第1页）",
+        "text_length": 45,
+        "category": "未分类",
+        "section": null,
+        "metadata": {
+          "page": 1,
+          "ocr": false,
+          "text_layer": true
+        },
+        "preview": "信息安全规范：远程访问内网必须使用公司 VPN。\n密码每90天更换一次，并启用多因素认证。"
+      },
+      {
+        "id": "sample_security-p2",
+        "title": "sample_security（第2页）",
+        "text_length": 20,
+        "category": "未分类",
+        "section": null,
+        "metadata": {
+          "page": 2,
+          "ocr": false,
+          "text_layer": true
+        },
+        "preview": "第二页：发现数据泄露应在24小时内上报。"
+      }
+    ]
+  },
+  {
+    "kind": "scanned_pdf",
+    "file": "data\\generated\\sample_scanned.pdf",
+    "documents": 1,
+    "items": [
+      {
+        "id": "sample_scanned-p1",
+        "title": "sample_scanned（第1页）",
+        "text_length": 33,
+        "category": "未分类",
+        "section": null,
+        "metadata": {
+          "page": 1,
+          "ocr": true,
+          "text_layer": false
+        },
+        "preview": "扫描件 OCR 文本：远程访问必须使用 VPN，密码每90天更换。"
+      }
+    ]
+  }
+]

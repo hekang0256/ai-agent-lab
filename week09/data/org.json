@@ -1,0 +1,21 @@
+{
+  "tenants": {
+    "acme": {
+      "name": "Acme 集团",
+      "departments": ["engineering", "sales", "hr", "finance", "legal"]
+    },
+    "globex": {
+      "name": "Globex 公司",
+      "departments": ["research", "ops"]
+    }
+  },
+  "users": [
+    {"id": "alice", "name": "Alice（工程）", "tenant": "acme", "department": "engineering", "roles": ["engineer"]},
+    {"id": "bob", "name": "Bob（销售）", "tenant": "acme", "department": "sales", "roles": ["sales"]},
+    {"id": "carol", "name": "Carol（人力）", "tenant": "acme", "department": "hr", "roles": ["hr"]},
+    {"id": "dave", "name": "Dave（财务）", "tenant": "acme", "department": "finance", "roles": ["finance"]},
+    {"id": "eve", "name": "Eve（合规）", "tenant": "acme", "department": "legal", "roles": ["compliance"]},
+    {"id": "frank", "name": "Frank（管理员）", "tenant": "acme", "department": "engineering", "roles": ["admin"]},
+    {"id": "grace", "name": "Grace（Globex 研究）", "tenant": "globex", "department": "research", "roles": ["engineer"]}
+  ]
+}

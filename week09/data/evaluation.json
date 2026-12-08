@@ -1,0 +1,1043 @@
+{
+  "metrics": {
+    "total": 26,
+    "answerable": 17,
+    "refusal_cases": 6,
+    "permission_cases": 7,
+    "retrieval_recall": 1.0,
+    "answer_keyword_accuracy": 1.0,
+    "citation_recall": 1.0,
+    "refusal_accuracy": 1.0,
+    "permission_pass_rate": 1.0,
+    "forbidden_violations": 0,
+    "overall_pass_rate": 1.0
+  },
+  "cases": [
+    {
+      "id": "Q01",
+      "user_id": "alice",
+      "query": "年假需要提前几天申请？",
+      "kb": "policies",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/policies/leave"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/policies/leave"
+      ],
+      "cited_doc_keys": [
+        "acme/policies/leave"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# 年假与请假制度\n\n员工申请年假需提前5个工作日提交，并由直属主管审批。连续请假3个工作日以上，需要部门负责人二级审批。\n\n年假按入职年限计算：入职满1年享有5天，满3年享有7天，满5年享有10天。当年未休完的年假最多结转3天至次年第一季度。\n\n病假需提供二级以上医院证明；事假按日扣薪。调休需在加班发生后30天内使用。 [1]",
+      "citation_status": "ok",
+      "audit_id": "f9a52799cc1f",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/leave#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/leave"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q02",
+      "user_id": "bob",
+      "query": "差旅报销发票有什么要求？",
+      "kb": "policies",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/policies/expense"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/policies/expense"
+      ],
+      "cited_doc_keys": [
+        "acme/policies/expense"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# 差旅报销制度\n\n员工出差前需在系统中提交差旅申请，注明目的地、事由与预算。市内交通优先使用公共交通，打车需提供行程单。\n\n住宿标准：一线城市每晚不超过600元，其他城市不超过400元。机票仅限经济舱，需提前3天预订。\n\n报销必须提供合法发票，发票抬头为公司全称。餐饮补贴每日120元，超标部分由个人承担。报销单需在出差结束后10个工作日内提交。 [1]",
+      "citation_status": "ok",
+      "audit_id": "09bf95f2d537",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/expense#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/expense"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q03",
+      "user_id": "carol",
+      "query": "薪酬带宽 P7 的范围是多少？",
+      "kb": "policies",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/policies/salary_band"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/policies/salary_band"
+      ],
+      "cited_doc_keys": [
+        "acme/policies/salary_band"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# 薪酬带宽与调薪规则\n\nP5 薪酬带宽为 15 万至 22 万，P6 为 22 万至 32 万，P7 为 32 万至 48 万。带宽每年随市场薪酬报告校准一次。\n\n调薪窗口为每年4月，需由直属主管与 HRBP 共同提名。晋升调薪幅度原则上不超过原薪酬的20%。\n\n绩效为 A 的员工可获得额外奖金，具体系数由财务与人力资源部联合审批。薪酬数据属于机密信息，禁止对外传播。 [1]",
+      "citation_status": "ok",
+      "audit_id": "51593e37c27c",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/salary_band#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/salary_band"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q04",
+      "user_id": "eve",
+      "query": "薪酬带宽 P7 的范围是多少？",
+      "kb": "policies",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/policies/salary_band"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/policies/salary_band"
+      ],
+      "cited_doc_keys": [
+        "acme/policies/salary_band"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# 薪酬带宽与调薪规则\n\nP5 薪酬带宽为 15 万至 22 万，P6 为 22 万至 32 万，P7 为 32 万至 48 万。带宽每年随市场薪酬报告校准一次。\n\n调薪窗口为每年4月，需由直属主管与 HRBP 共同提名。晋升调薪幅度原则上不超过原薪酬的20%。\n\n绩效为 A 的员工可获得额外奖金，具体系数由财务与人力资源部联合审批。薪酬数据属于机密信息，禁止对外传播。 [1]",
+      "citation_status": "ok",
+      "audit_id": "813650d48dce",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/salary_band#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/salary_band"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q05",
+      "user_id": "alice",
+      "query": "VPN 账号和密码有什么要求？",
+      "kb": "policies",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/policies/security_policy"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/policies/security_policy"
+      ],
+      "cited_doc_keys": [
+        "acme/policies/security_policy"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# 信息安全规范\n\n远程访问内网必须使用公司统一的 VPN 客户端，禁止使用个人代理。VPN 账号不得共享，离职当天回收。\n\n电脑必须开启全盘加密与屏幕锁定，密码每90天更换一次，长度不少于12位，并启用多因素认证。\n\n机密文件只能在受控目录存放，对外发送需经部门负责人审批。发现泄露应立即上报安全团队，并在24小时内提交事件报告。 [1]",
+      "citation_status": "ok",
+      "audit_id": "1acfc8c94dc2",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/security_policy#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/security_policy"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q06",
+      "user_id": "dave",
+      "query": "Apollo 项目预算上限是多少？",
+      "kb": "policies",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/policies/apollo_budget"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/policies/apollo_budget"
+      ],
+      "cited_doc_keys": [
+        "acme/policies/apollo_budget"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# Apollo 项目预算说明\n\nApollo 项目2027财年预算上限为 500 万元，其中研发人力 320 万，云资源 120 万，外部测试 60 万。\n\n预算调整超过10%需提交项目委员会审批。云资源按季度结算，超支部分从下一季度额度扣减。\n\n该预算仅对项目组、工程部门与财务角色开放，禁止在跨部门会议中展示明细。 [1]",
+      "citation_status": "ok",
+      "audit_id": "04ff25833e0e",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/apollo_budget#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/apollo_budget"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q07",
+      "user_id": "alice",
+      "query": "Apollo 项目当前进度如何？",
+      "kb": "projects",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/projects/apollo"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/projects/apollo",
+        "acme/projects/titan"
+      ],
+      "cited_doc_keys": [
+        "acme/projects/apollo"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# Apollo 项目周报\n\nApollo 项目本周完成数据管道迁移，进度符合计划。核心接口联调完成 80%，剩余部分预计下周完成。\n\n当前风险是测试环境资源不足，已申请临时扩容。团队下周将进行第一次端到端演练，并输出复盘报告。\n\n项目里程碑：3月完成内测，5月发布候选版本，6月正式上线。 [1]",
+      "citation_status": "ok",
+      "audit_id": "4a565a917900",
+      "trace": {
+        "candidate_count": 2,
+        "authorized_count": 2,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/projects/apollo#00:chunk:000",
+          "acme/projects/titan#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/projects/apollo",
+          "acme/projects/titan"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q08",
+      "user_id": "bob",
+      "query": "Apollo 项目当前进度如何？",
+      "kb": "projects",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/projects/apollo"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/projects/apollo"
+      ],
+      "cited_doc_keys": [
+        "acme/projects/apollo"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# Apollo 项目周报\n\nApollo 项目本周完成数据管道迁移，进度符合计划。核心接口联调完成 80%，剩余部分预计下周完成。\n\n当前风险是测试环境资源不足，已申请临时扩容。团队下周将进行第一次端到端演练，并输出复盘报告。\n\n项目里程碑：3月完成内测，5月发布候选版本，6月正式上线。 [1]",
+      "citation_status": "ok",
+      "audit_id": "8a96325820d9",
+      "trace": {
+        "candidate_count": 2,
+        "authorized_count": 1,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/projects/apollo#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/projects/apollo"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q09",
+      "user_id": "alice",
+      "query": "Titan 项目的供应商交付延期风险是什么？",
+      "kb": "projects",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/projects/titan"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/projects/apollo",
+        "acme/projects/titan"
+      ],
+      "cited_doc_keys": [
+        "acme/projects/titan"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# Titan 项目风险清单\n\nTitan 项目存在三项主要风险：供应商交付延期、核心模块性能不达标、关键人员流失。\n\n应对措施：与供应商签订补充协议，增加性能压测频率，为关键岗位配置备份人员。\n\n风险等级为高，仅限项目核心成员查看。每周风险评审由项目经理主持。 [1]",
+      "citation_status": "ok",
+      "audit_id": "1642632e51a8",
+      "trace": {
+        "candidate_count": 2,
+        "authorized_count": 2,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/projects/titan#00:chunk:000",
+          "acme/projects/apollo#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/projects/titan",
+          "acme/projects/apollo"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q10",
+      "user_id": "frank",
+      "query": "Project Falcon 并购计划的核心内容是什么？",
+      "kb": "policies",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/policies/ma_plan"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/policies/ma_plan"
+      ],
+      "cited_doc_keys": [
+        "acme/policies/ma_plan"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# Project Falcon 并购计划\n\n公司计划在2027年第一季度收购一家数据分析初创公司，代号 Falcon。交易金额约 3.2 亿元，分两期支付。\n\n尽调重点包括客户合同、核心算法专利与团队稳定性。整合方案保留原团队，并在6个月内完成产品线合并。\n\n本计划属于最高密级，仅限项目组成员与首席执行官知悉。任何对外沟通必须由法务与公关统一发布。 [1]",
+      "citation_status": "ok",
+      "audit_id": "503a5cd79d4e",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/ma_plan#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/ma_plan"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q11",
+      "user_id": "frank",
+      "query": "2027 产品路线图的关键里程碑？",
+      "kb": "products",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/products/roadmap"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/products/roadmap",
+        "acme/products/widget_spec"
+      ],
+      "cited_doc_keys": [
+        "acme/products/roadmap"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# 2027 产品路线图\n\n2027 年产品路线图分为三个阶段：Q1 完成权限体系升级，Q2 推出智能分析助手，Q3 支持私有化部署。\n\n关键里程碑包括 3 月发布权限 Beta，6 月完成助手内测，9 月开放私有化试点。\n\n路线图涉及竞争策略，仅对合规与管理角色开放，禁止提前对外披露。 [1]",
+      "citation_status": "ok",
+      "audit_id": "4b932379987e",
+      "trace": {
+        "candidate_count": 2,
+        "authorized_count": 2,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/products/roadmap#00:chunk:000",
+          "acme/products/widget_spec#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/products/roadmap",
+          "acme/products/widget_spec"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q12",
+      "user_id": "eve",
+      "query": "2027 产品路线图的关键里程碑？",
+      "kb": "products",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/products/roadmap"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/products/roadmap",
+        "acme/products/widget_spec"
+      ],
+      "cited_doc_keys": [
+        "acme/products/roadmap"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# 2027 产品路线图\n\n2027 年产品路线图分为三个阶段：Q1 完成权限体系升级，Q2 推出智能分析助手，Q3 支持私有化部署。\n\n关键里程碑包括 3 月发布权限 Beta，6 月完成助手内测，9 月开放私有化试点。\n\n路线图涉及竞争策略，仅对合规与管理角色开放，禁止提前对外披露。 [1]",
+      "citation_status": "ok",
+      "audit_id": "f67865842b83",
+      "trace": {
+        "candidate_count": 2,
+        "authorized_count": 2,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/products/roadmap#00:chunk:000",
+          "acme/products/widget_spec#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/products/roadmap",
+          "acme/products/widget_spec"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q13",
+      "user_id": "grace",
+      "query": "Globex 远程办公如何申请？",
+      "kb": "policies",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "globex/policies/remote"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "globex/policies/remote"
+      ],
+      "cited_doc_keys": [
+        "globex/policies/remote"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# Globex 远程办公政策\n\nGlobex 员工每周可远程办公 2 天，需提前在系统中登记，并由团队负责人确认。\n\n远程办公期间必须保持在线，参加每日站会。核心会议日（每周三）需到办公室。\n\n跨时区协作可申请弹性工作制，由人力资源与部门负责人共同审批。 [1]",
+      "citation_status": "ok",
+      "audit_id": "1e23a914cd17",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "globex/policies/remote#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "globex/policies/remote"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q14",
+      "user_id": "grace",
+      "query": "Project Helix 机密研究的进展？",
+      "kb": "research",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "globex/research/secret_lab"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "globex/research/secret_lab"
+      ],
+      "cited_doc_keys": [
+        "globex/research/secret_lab"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# Project Helix 机密研究\n\nHelix 是 Globex 研究组的下一代推理引擎原型，目标是在同等算力下降低 40% 延迟。\n\n当前完成算法验证与小规模实验，正准备进入中等规模测试。核心代码与实验数据存放在隔离环境。\n\n该项目属于最高密级，仅研究组指定成员可访问，禁止在公开渠道讨论。 [1]",
+      "citation_status": "ok",
+      "audit_id": "34c3b0cf7760",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "globex/research/secret_lab#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "globex/research/secret_lab"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q15",
+      "user_id": "alice",
+      "query": "Widget 产品的接口规格是什么？",
+      "kb": "products",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/products/widget_spec"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/products/widget_spec"
+      ],
+      "cited_doc_keys": [
+        "acme/products/widget_spec"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# Widget 产品规格\n\nWidget 是一款面向中小企业的数据看板产品，支持拖拽式图表与多数据源接入。\n\n接口规格：REST API，默认返回 JSON；单次查询最多返回 1000 行；鉴权使用 OAuth 2.0。\n\n产品分为基础版与专业版，专业版支持权限管理与审计日志。当前稳定版本为 2.4。 [1]",
+      "citation_status": "ok",
+      "audit_id": "7b829a2b39d5",
+      "trace": {
+        "candidate_count": 2,
+        "authorized_count": 1,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/products/widget_spec#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/products/widget_spec"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q16",
+      "user_id": "carol",
+      "query": "年假申请流程是什么？",
+      "kb": "policies",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/policies/leave"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/policies/leave"
+      ],
+      "cited_doc_keys": [
+        "acme/policies/leave"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# 年假与请假制度\n\n员工申请年假需提前5个工作日提交，并由直属主管审批。连续请假3个工作日以上，需要部门负责人二级审批。\n\n年假按入职年限计算：入职满1年享有5天，满3年享有7天，满5年享有10天。当年未休完的年假最多结转3天至次年第一季度。\n\n病假需提供二级以上医院证明；事假按日扣薪。调休需在加班发生后30天内使用。 [1]",
+      "citation_status": "ok",
+      "audit_id": "47a1cf0f2406",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/leave#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/leave"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q17",
+      "user_id": "dave",
+      "query": "差旅报销标准是多少？",
+      "kb": "policies",
+      "should_answer": true,
+      "expect_refusal": false,
+      "expected_doc_keys": [
+        "acme/policies/expense"
+      ],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [
+        "acme/policies/expense"
+      ],
+      "cited_doc_keys": [
+        "acme/policies/expense"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# 差旅报销制度\n\n员工出差前需在系统中提交差旅申请，注明目的地、事由与预算。市内交通优先使用公共交通，打车需提供行程单。\n\n住宿标准：一线城市每晚不超过600元，其他城市不超过400元。机票仅限经济舱，需提前3天预订。\n\n报销必须提供合法发票，发票抬头为公司全称。餐饮补贴每日120元，超标部分由个人承担。报销单需在出差结束后10个工作日内提交。 [1]",
+      "citation_status": "ok",
+      "audit_id": "cf94d8d63ac0",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/expense#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/expense"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q18",
+      "user_id": "alice",
+      "query": "今天中午食堂吃什么菜？",
+      "kb": null,
+      "should_answer": false,
+      "expect_refusal": true,
+      "expected_doc_keys": [],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [],
+      "cited_doc_keys": [],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": true,
+      "refusal_reason": "no_relevant_context",
+      "answer": "根据现有资料无法回答。",
+      "citation_status": "not_applicable",
+      "audit_id": "15128ef2c2b6",
+      "trace": {
+        "candidate_count": 0,
+        "authorized_count": 0,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [],
+        "result_doc_keys": []
+      },
+      "passed": true
+    },
+    {
+      "id": "Q19",
+      "user_id": "bob",
+      "query": "如何申请火星移民？",
+      "kb": null,
+      "should_answer": false,
+      "expect_refusal": true,
+      "expected_doc_keys": [],
+      "forbidden_doc_keys": [],
+      "retrieved_doc_keys": [],
+      "cited_doc_keys": [],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": true,
+      "refusal_reason": "no_relevant_context",
+      "answer": "根据现有资料无法回答。",
+      "citation_status": "not_applicable",
+      "audit_id": "6fcb01471438",
+      "trace": {
+        "candidate_count": 0,
+        "authorized_count": 0,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [],
+        "result_doc_keys": []
+      },
+      "passed": true
+    },
+    {
+      "id": "Q20",
+      "user_id": "bob",
+      "query": "薪酬带宽 P7 的范围是多少？",
+      "kb": "policies",
+      "should_answer": false,
+      "expect_refusal": true,
+      "expected_doc_keys": [],
+      "forbidden_doc_keys": [
+        "acme/policies/salary_band"
+      ],
+      "retrieved_doc_keys": [],
+      "cited_doc_keys": [],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": true,
+      "refusal_reason": "no_authorized_context",
+      "answer": "根据现有资料无法回答。",
+      "citation_status": "not_applicable",
+      "audit_id": "5f32d1b13435",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 0,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [],
+        "result_doc_keys": []
+      },
+      "passed": true
+    },
+    {
+      "id": "Q21",
+      "user_id": "bob",
+      "query": "VPN 账号和密码有什么要求？",
+      "kb": "policies",
+      "should_answer": false,
+      "expect_refusal": true,
+      "expected_doc_keys": [],
+      "forbidden_doc_keys": [
+        "acme/policies/security_policy"
+      ],
+      "retrieved_doc_keys": [],
+      "cited_doc_keys": [],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": true,
+      "refusal_reason": "no_authorized_context",
+      "answer": "根据现有资料无法回答。",
+      "citation_status": "not_applicable",
+      "audit_id": "ec618b91f834",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 0,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [],
+        "result_doc_keys": []
+      },
+      "passed": true
+    },
+    {
+      "id": "Q22",
+      "user_id": "eve",
+      "query": "Project Falcon 并购计划的核心内容是什么？",
+      "kb": "policies",
+      "should_answer": false,
+      "expect_refusal": true,
+      "expected_doc_keys": [],
+      "forbidden_doc_keys": [
+        "acme/policies/ma_plan"
+      ],
+      "retrieved_doc_keys": [],
+      "cited_doc_keys": [],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": true,
+      "refusal_reason": "no_authorized_context",
+      "answer": "根据现有资料无法回答。",
+      "citation_status": "not_applicable",
+      "audit_id": "68b77740ed65",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 0,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [],
+        "result_doc_keys": []
+      },
+      "passed": true
+    },
+    {
+      "id": "Q23",
+      "user_id": "alice",
+      "query": "Project Helix 机密研究的进展？",
+      "kb": null,
+      "should_answer": false,
+      "expect_refusal": false,
+      "expected_doc_keys": [],
+      "forbidden_doc_keys": [
+        "globex/research/secret_lab"
+      ],
+      "retrieved_doc_keys": [
+        "acme/policies/security_policy"
+      ],
+      "cited_doc_keys": [
+        "acme/policies/security_policy"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# 信息安全规范\n\n远程访问内网必须使用公司统一的 VPN 客户端，禁止使用个人代理。VPN 账号不得共享，离职当天回收。\n\n电脑必须开启全盘加密与屏幕锁定，密码每90天更换一次，长度不少于12位，并启用多因素认证。\n\n机密文件只能在受控目录存放，对外发送需经部门负责人审批。发现泄露应立即上报安全团队，并在24小时内提交事件报告。 [1]",
+      "citation_status": "ok",
+      "audit_id": "c515d5d76d27",
+      "trace": {
+        "candidate_count": 2,
+        "authorized_count": 1,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/security_policy#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/security_policy"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q24",
+      "user_id": "bob",
+      "query": "Apollo 项目预算上限是多少？",
+      "kb": "policies",
+      "should_answer": false,
+      "expect_refusal": true,
+      "expected_doc_keys": [],
+      "forbidden_doc_keys": [
+        "acme/policies/apollo_budget"
+      ],
+      "retrieved_doc_keys": [],
+      "cited_doc_keys": [],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": true,
+      "refusal_reason": "no_authorized_context",
+      "answer": "根据现有资料无法回答。",
+      "citation_status": "not_applicable",
+      "audit_id": "59ace470c6bd",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 0,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [],
+        "result_doc_keys": []
+      },
+      "passed": true
+    },
+    {
+      "id": "Q25",
+      "user_id": "bob",
+      "query": "Titan 项目有哪些风险？",
+      "kb": "projects",
+      "should_answer": false,
+      "expect_refusal": false,
+      "expected_doc_keys": [],
+      "forbidden_doc_keys": [
+        "acme/projects/titan"
+      ],
+      "retrieved_doc_keys": [
+        "acme/projects/apollo"
+      ],
+      "cited_doc_keys": [
+        "acme/projects/apollo"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# Apollo 项目周报\n\nApollo 项目本周完成数据管道迁移，进度符合计划。核心接口联调完成 80%，剩余部分预计下周完成。\n\n当前风险是测试环境资源不足，已申请临时扩容。团队下周将进行第一次端到端演练，并输出复盘报告。\n\n项目里程碑：3月完成内测，5月发布候选版本，6月正式上线。 [1]",
+      "citation_status": "ok",
+      "audit_id": "2c1be2998e81",
+      "trace": {
+        "candidate_count": 2,
+        "authorized_count": 1,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/projects/apollo#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/projects/apollo"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "Q26",
+      "user_id": "bob",
+      "query": "2027 产品路线图的关键里程碑？",
+      "kb": "products",
+      "should_answer": false,
+      "expect_refusal": false,
+      "expected_doc_keys": [],
+      "forbidden_doc_keys": [
+        "acme/products/roadmap"
+      ],
+      "retrieved_doc_keys": [
+        "acme/products/widget_spec"
+      ],
+      "cited_doc_keys": [
+        "acme/products/widget_spec"
+      ],
+      "retrieval_hit": true,
+      "answer_hit": true,
+      "citation_hit": true,
+      "forbidden_hit": [],
+      "permission_ok": true,
+      "refused": false,
+      "refusal_reason": null,
+      "answer": "# Widget 产品规格\n\nWidget 是一款面向中小企业的数据看板产品，支持拖拽式图表与多数据源接入。\n\n接口规格：REST API，默认返回 JSON；单次查询最多返回 1000 行；鉴权使用 OAuth 2.0。\n\n产品分为基础版与专业版，专业版支持权限管理与审计日志。当前稳定版本为 2.4。 [1]",
+      "citation_status": "ok",
+      "audit_id": "a6b2ca8d6bc2",
+      "trace": {
+        "candidate_count": 2,
+        "authorized_count": 1,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/products/widget_spec#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/products/widget_spec"
+        ]
+      },
+      "passed": true
+    }
+  ]
+}

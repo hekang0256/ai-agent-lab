@@ -1,0 +1,276 @@
+{
+  "cases": [
+    {
+      "query": "远程访问内网必须使用什么？",
+      "answer": "# 信息安全规范\n\n远程访问内网必须使用公司统一的 VPN 客户端，禁止使用个人代理。VPN 账号不得共享，离职当天回收。\n\n电脑必须开启全盘加密与屏幕锁定，密码每90天更换一次，长度不少于12位，并启用多因素认证。\n\n机密文件只能在受控目录存放，对外发送需经部门负责人审批。发现泄露应立即上报安全团队，并在24小时内提交事件报告。 [1]",
+      "user_id": "alice",
+      "tenant": "acme",
+      "kb": "policies",
+      "evidence": [
+        {
+          "chunk_id": "acme/policies/security_policy#00:chunk:000",
+          "tenant": "acme",
+          "kb": "policies",
+          "doc_key": "acme/policies/security_policy",
+          "version": 1,
+          "document_id": "acme/policies/security_policy#00",
+          "title": "信息安全规范",
+          "section": "security_policy",
+          "source": "D:\\ai-agent-lab\\week09\\data\\corpus\\acme\\policies\\security_policy.md",
+          "classification": "confidential",
+          "score": 0.278376,
+          "text": "# 信息安全规范\n\n远程访问内网必须使用公司统一的 VPN 客户端，禁止使用个人代理。VPN 账号不得共享，离职当天回收。\n\n电脑必须开启全盘加密与屏幕锁定，密码每90天更换一次，长度不少于12位，并启用多因素认证。\n\n机密文件只能在受控目录存放，对外发送需经部门负责人审批。发现泄露应立即上报安全团队，并在24小时内提交事件报告。"
+        }
+      ],
+      "citations": [
+        {
+          "index": 1,
+          "chunk_id": "acme/policies/security_policy#00:chunk:000",
+          "tenant": "acme",
+          "kb": "policies",
+          "doc_key": "acme/policies/security_policy",
+          "version": 1,
+          "document_id": "acme/policies/security_policy#00",
+          "title": "信息安全规范",
+          "section": "security_policy",
+          "source": "D:\\ai-agent-lab\\week09\\data\\corpus\\acme\\policies\\security_policy.md",
+          "classification": "confidential",
+          "score": 0.2783758821649613,
+          "text": "# 信息安全规范\n\n远程访问内网必须使用公司统一的 VPN 客户端，禁止使用个人代理。VPN 账号不得共享，离职当天回收。\n\n电脑必须开启全盘加密与屏幕锁定，密码每90天更换一次，长度不少于12位，并启用多因素认证。\n\n机密文件只能在受控目录存放，对外发送需经部门负责人审批。发现泄露应立即上报安全团队，并在24小时内提交事件报告。"
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "citation_status": "ok",
+      "invalid_citation_indexes": [],
+      "model": "mock-rag-llm-v1",
+      "usage": {
+        "prompt_tokens": 449,
+        "completion_tokens": 150,
+        "total_tokens": 599
+      },
+      "latency_ms": 0.374,
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/security_policy#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/security_policy"
+        ]
+      },
+      "audit_id": "1b4f7d25c5f9"
+    },
+    {
+      "query": "远程访问内网必须使用什么？",
+      "answer": "根据现有资料无法回答。",
+      "user_id": "bob",
+      "tenant": "acme",
+      "kb": "policies",
+      "evidence": [],
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "no_authorized_context",
+      "citation_status": "not_applicable",
+      "invalid_citation_indexes": [],
+      "model": "",
+      "usage": {},
+      "latency_ms": 0.0,
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 0,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [],
+        "result_doc_keys": []
+      },
+      "audit_id": "c1310195125e"
+    },
+    {
+      "query": "Apollo 项目预算上限是多少？",
+      "answer": "# Apollo 项目预算说明\n\nApollo 项目2027财年预算上限为 500 万元，其中研发人力 320 万，云资源 120 万，外部测试 60 万。\n\n预算调整超过10%需提交项目委员会审批。云资源按季度结算，超支部分从下一季度额度扣减。\n\n该预算仅对项目组、工程部门与财务角色开放，禁止在跨部门会议中展示明细。 [1]",
+      "user_id": "dave",
+      "tenant": "acme",
+      "kb": "policies",
+      "evidence": [
+        {
+          "chunk_id": "acme/policies/apollo_budget#00:chunk:000",
+          "tenant": "acme",
+          "kb": "policies",
+          "doc_key": "acme/policies/apollo_budget",
+          "version": 1,
+          "document_id": "acme/policies/apollo_budget#00",
+          "title": "Apollo 项目预算说明",
+          "section": "apollo_budget",
+          "source": "D:\\ai-agent-lab\\week09\\data\\corpus\\acme\\policies\\apollo_budget.md",
+          "classification": "confidential",
+          "score": 0.70349,
+          "text": "# Apollo 项目预算说明\n\nApollo 项目2027财年预算上限为 500 万元，其中研发人力 320 万，云资源 120 万，外部测试 60 万。\n\n预算调整超过10%需提交项目委员会审批。云资源按季度结算，超支部分从下一季度额度扣减。\n\n该预算仅对项目组、工程部门与财务角色开放，禁止在跨部门会议中展示明细。"
+        }
+      ],
+      "citations": [
+        {
+          "index": 1,
+          "chunk_id": "acme/policies/apollo_budget#00:chunk:000",
+          "tenant": "acme",
+          "kb": "policies",
+          "doc_key": "acme/policies/apollo_budget",
+          "version": 1,
+          "document_id": "acme/policies/apollo_budget#00",
+          "title": "Apollo 项目预算说明",
+          "section": "apollo_budget",
+          "source": "D:\\ai-agent-lab\\week09\\data\\corpus\\acme\\policies\\apollo_budget.md",
+          "classification": "confidential",
+          "score": 0.7034899684782211,
+          "text": "# Apollo 项目预算说明\n\nApollo 项目2027财年预算上限为 500 万元，其中研发人力 320 万，云资源 120 万，外部测试 60 万。\n\n预算调整超过10%需提交项目委员会审批。云资源按季度结算，超支部分从下一季度额度扣减。\n\n该预算仅对项目组、工程部门与财务角色开放，禁止在跨部门会议中展示明细。"
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "citation_status": "ok",
+      "invalid_citation_indexes": [],
+      "model": "mock-rag-llm-v1",
+      "usage": {
+        "prompt_tokens": 422,
+        "completion_tokens": 125,
+        "total_tokens": 547
+      },
+      "latency_ms": 0.177,
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/apollo_budget#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/apollo_budget"
+        ]
+      },
+      "audit_id": "d7bb919d59ff"
+    },
+    {
+      "query": "Apollo 项目预算上限是多少？",
+      "answer": "根据现有资料无法回答。",
+      "user_id": "bob",
+      "tenant": "acme",
+      "kb": "policies",
+      "evidence": [],
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "no_authorized_context",
+      "citation_status": "not_applicable",
+      "invalid_citation_indexes": [],
+      "model": "",
+      "usage": {},
+      "latency_ms": 0.0,
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 0,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [],
+        "result_doc_keys": []
+      },
+      "audit_id": "a348f436c559"
+    }
+  ],
+  "audit": [
+    {
+      "request_id": "1b4f7d25c5f9",
+      "tenant": "acme",
+      "user_id": "alice",
+      "department": "engineering",
+      "roles": [
+        "engineer"
+      ],
+      "kb": "policies",
+      "query": "远程访问内网必须使用什么？",
+      "candidate_count": 1,
+      "authorized_count": 1,
+      "denied_count": 0,
+      "returned_chunk_ids": [
+        "acme/policies/security_policy#00:chunk:000"
+      ],
+      "cited_doc_keys": [
+        "acme/policies/security_policy"
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "latency_ms": 0.374,
+      "model": "mock-rag-llm-v1",
+      "timestamp": "2026-12-08T07:07:29.115+00:00"
+    },
+    {
+      "request_id": "c1310195125e",
+      "tenant": "acme",
+      "user_id": "bob",
+      "department": "sales",
+      "roles": [
+        "sales"
+      ],
+      "kb": "policies",
+      "query": "远程访问内网必须使用什么？",
+      "candidate_count": 1,
+      "authorized_count": 0,
+      "denied_count": 1,
+      "returned_chunk_ids": [],
+      "cited_doc_keys": [],
+      "refused": true,
+      "refusal_reason": "no_authorized_context",
+      "latency_ms": 0.348,
+      "model": "",
+      "timestamp": "2026-12-08T07:07:29.116+00:00"
+    },
+    {
+      "request_id": "d7bb919d59ff",
+      "tenant": "acme",
+      "user_id": "dave",
+      "department": "finance",
+      "roles": [
+        "finance"
+      ],
+      "kb": "policies",
+      "query": "Apollo 项目预算上限是多少？",
+      "candidate_count": 1,
+      "authorized_count": 1,
+      "denied_count": 0,
+      "returned_chunk_ids": [
+        "acme/policies/apollo_budget#00:chunk:000"
+      ],
+      "cited_doc_keys": [
+        "acme/policies/apollo_budget"
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "latency_ms": 0.177,
+      "model": "mock-rag-llm-v1",
+      "timestamp": "2026-12-08T07:07:29.116+00:00"
+    },
+    {
+      "request_id": "a348f436c559",
+      "tenant": "acme",
+      "user_id": "bob",
+      "department": "sales",
+      "roles": [
+        "sales"
+      ],
+      "kb": "policies",
+      "query": "Apollo 项目预算上限是多少？",
+      "candidate_count": 1,
+      "authorized_count": 0,
+      "denied_count": 1,
+      "returned_chunk_ids": [],
+      "cited_doc_keys": [],
+      "refused": true,
+      "refusal_reason": "no_authorized_context",
+      "latency_ms": 0.328,
+      "model": "",
+      "timestamp": "2026-12-08T07:07:29.117+00:00"
+    }
+  ]
+}

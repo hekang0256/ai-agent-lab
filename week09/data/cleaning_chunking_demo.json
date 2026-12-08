@@ -1,0 +1,36 @@
+{
+  "cleaning": {
+    "raw_length": 108,
+    "cleaned_length": 56,
+    "raw_lines": 14,
+    "cleaned_lines": 5,
+    "removed_boilerplate": true,
+    "removed_zero_width": true,
+    "cleaned_preview": "差旅报销必须提供合法发票。\n\n住宿标准：一线城市每晚不超过600元。\n\n报销单需在出差结束后10个工作日内提交。"
+  },
+  "chunk_size": 120,
+  "overlap": 20,
+  "strategies": {
+    "sentence": {
+      "count": 2,
+      "avg_length": 96.0,
+      "min_length": 82,
+      "max_length": 110,
+      "first_preview": "# 差旅报销制度\n\n员工出差前需在系统中提交差旅申请，注明目的地、事由与预算。市内交通优先使用公共交通，打车需提供行程单"
+    },
+    "paragraph": {
+      "count": 2,
+      "avg_length": 86.0,
+      "min_length": 62,
+      "max_length": 110,
+      "first_preview": "# 差旅报销制度\n\n员工出差前需在系统中提交差旅申请，注明目的地、事由与预算。市内交通优先使用公共交通，打车需提供行程单"
+    },
+    "fixed": {
+      "count": 2,
+      "avg_length": 97.0,
+      "min_length": 74,
+      "max_length": 120,
+      "first_preview": "# 差旅报销制度\n\n员工出差前需在系统中提交差旅申请，注明目的地、事由与预算。市内交通优先使用公共交通，打车需提供行程单"
+    }
+  }
+}

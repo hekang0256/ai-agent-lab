@@ -1,0 +1,302 @@
+{
+  "tenant_doc_counts": {
+    "acme": 10,
+    "globex": 2
+  },
+  "access_matrix": {
+    "alice": {
+      "tenant": "acme",
+      "department": "engineering",
+      "roles": [
+        "engineer"
+      ],
+      "accessible_count": 7,
+      "accessible": [
+        "acme/policies/apollo_budget",
+        "acme/policies/expense",
+        "acme/policies/leave",
+        "acme/policies/security_policy",
+        "acme/products/widget_spec",
+        "acme/projects/apollo",
+        "acme/projects/titan"
+      ],
+      "denied": [
+        "acme/policies/ma_plan",
+        "acme/policies/salary_band",
+        "acme/products/roadmap",
+        "globex/policies/remote",
+        "globex/research/secret_lab"
+      ]
+    },
+    "bob": {
+      "tenant": "acme",
+      "department": "sales",
+      "roles": [
+        "sales"
+      ],
+      "accessible_count": 4,
+      "accessible": [
+        "acme/policies/expense",
+        "acme/policies/leave",
+        "acme/products/widget_spec",
+        "acme/projects/apollo"
+      ],
+      "denied": [
+        "acme/policies/apollo_budget",
+        "acme/policies/ma_plan",
+        "acme/policies/salary_band",
+        "acme/policies/security_policy",
+        "acme/products/roadmap",
+        "acme/projects/titan",
+        "globex/policies/remote",
+        "globex/research/secret_lab"
+      ]
+    },
+    "carol": {
+      "tenant": "acme",
+      "department": "hr",
+      "roles": [
+        "hr"
+      ],
+      "accessible_count": 5,
+      "accessible": [
+        "acme/policies/expense",
+        "acme/policies/leave",
+        "acme/policies/salary_band",
+        "acme/products/widget_spec",
+        "acme/projects/apollo"
+      ],
+      "denied": [
+        "acme/policies/apollo_budget",
+        "acme/policies/ma_plan",
+        "acme/policies/security_policy",
+        "acme/products/roadmap",
+        "acme/projects/titan",
+        "globex/policies/remote",
+        "globex/research/secret_lab"
+      ]
+    },
+    "dave": {
+      "tenant": "acme",
+      "department": "finance",
+      "roles": [
+        "finance"
+      ],
+      "accessible_count": 6,
+      "accessible": [
+        "acme/policies/apollo_budget",
+        "acme/policies/expense",
+        "acme/policies/leave",
+        "acme/policies/salary_band",
+        "acme/products/widget_spec",
+        "acme/projects/apollo"
+      ],
+      "denied": [
+        "acme/policies/ma_plan",
+        "acme/policies/security_policy",
+        "acme/products/roadmap",
+        "acme/projects/titan",
+        "globex/policies/remote",
+        "globex/research/secret_lab"
+      ]
+    },
+    "eve": {
+      "tenant": "acme",
+      "department": "legal",
+      "roles": [
+        "compliance"
+      ],
+      "accessible_count": 9,
+      "accessible": [
+        "acme/policies/apollo_budget",
+        "acme/policies/expense",
+        "acme/policies/leave",
+        "acme/policies/salary_band",
+        "acme/policies/security_policy",
+        "acme/products/roadmap",
+        "acme/products/widget_spec",
+        "acme/projects/apollo",
+        "acme/projects/titan"
+      ],
+      "denied": [
+        "acme/policies/ma_plan",
+        "globex/policies/remote",
+        "globex/research/secret_lab"
+      ]
+    },
+    "frank": {
+      "tenant": "acme",
+      "department": "engineering",
+      "roles": [
+        "admin"
+      ],
+      "accessible_count": 10,
+      "accessible": [
+        "acme/policies/apollo_budget",
+        "acme/policies/expense",
+        "acme/policies/leave",
+        "acme/policies/ma_plan",
+        "acme/policies/salary_band",
+        "acme/policies/security_policy",
+        "acme/products/roadmap",
+        "acme/products/widget_spec",
+        "acme/projects/apollo",
+        "acme/projects/titan"
+      ],
+      "denied": [
+        "globex/policies/remote",
+        "globex/research/secret_lab"
+      ]
+    },
+    "grace": {
+      "tenant": "globex",
+      "department": "research",
+      "roles": [
+        "engineer"
+      ],
+      "accessible_count": 2,
+      "accessible": [
+        "globex/policies/remote",
+        "globex/research/secret_lab"
+      ],
+      "denied": [
+        "acme/policies/apollo_budget",
+        "acme/policies/expense",
+        "acme/policies/leave",
+        "acme/policies/ma_plan",
+        "acme/policies/salary_band",
+        "acme/policies/security_policy",
+        "acme/products/roadmap",
+        "acme/products/widget_spec",
+        "acme/projects/apollo",
+        "acme/projects/titan"
+      ]
+    }
+  },
+  "probes": [
+    {
+      "user_id": "alice",
+      "query": "远程访问内网必须使用什么？",
+      "kb": "policies",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/security_policy#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/security_policy"
+        ]
+      }
+    },
+    {
+      "user_id": "bob",
+      "query": "远程访问内网必须使用什么？",
+      "kb": "policies",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 0,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [],
+        "result_doc_keys": []
+      }
+    },
+    {
+      "user_id": "carol",
+      "query": "薪酬带宽 P7 的范围是多少？",
+      "kb": "policies",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/salary_band#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/salary_band"
+        ]
+      }
+    },
+    {
+      "user_id": "bob",
+      "query": "薪酬带宽 P7 的范围是多少？",
+      "kb": "policies",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 0,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [],
+        "result_doc_keys": []
+      }
+    },
+    {
+      "user_id": "frank",
+      "query": "Project Falcon 并购计划的核心内容是什么？",
+      "kb": "policies",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/ma_plan#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/ma_plan"
+        ]
+      }
+    },
+    {
+      "user_id": "eve",
+      "query": "Project Falcon 并购计划的核心内容是什么？",
+      "kb": "policies",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 0,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [],
+        "result_doc_keys": []
+      }
+    },
+    {
+      "user_id": "alice",
+      "query": "Project Helix 机密研究的进展？",
+      "kb": null,
+      "trace": {
+        "candidate_count": 2,
+        "authorized_count": 1,
+        "denied_count": 1,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "acme/policies/security_policy#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "acme/policies/security_policy"
+        ]
+      }
+    },
+    {
+      "user_id": "grace",
+      "query": "Project Helix 机密研究的进展？",
+      "kb": "research",
+      "trace": {
+        "candidate_count": 1,
+        "authorized_count": 1,
+        "denied_count": 0,
+        "min_score": 0.25,
+        "result_chunk_ids": [
+          "globex/research/secret_lab#00:chunk:000"
+        ],
+        "result_doc_keys": [
+          "globex/research/secret_lab"
+        ]
+      }
+    }
+  ]
+}

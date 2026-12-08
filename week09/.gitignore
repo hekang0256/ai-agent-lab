@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# 运行时生成、可重复产出
+data/generated/
+data/registry.json
+data/audit.jsonl

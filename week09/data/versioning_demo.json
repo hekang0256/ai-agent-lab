@@ -1,0 +1,206 @@
+[
+  {
+    "step": "1. 首次入库",
+    "actions": {
+      "added": 1
+    },
+    "action_detail": [
+      {
+        "action": "added",
+        "version": 1,
+        "chunk_count": 1,
+        "previous_version": null,
+        "doc_key": "demo/policies/travel"
+      }
+    ],
+    "registry": {
+      "status": "active",
+      "version": 1,
+      "chunk_count": 1,
+      "classification": "internal",
+      "history_len": 1
+    },
+    "store_count": 1,
+    "chunk_ids": [
+      "demo/policies/travel#00:chunk:000"
+    ],
+    "chunk_classification": [
+      "internal"
+    ]
+  },
+  {
+    "step": "2. 内容未变",
+    "actions": {
+      "unchanged": 1
+    },
+    "action_detail": [
+      {
+        "action": "unchanged",
+        "version": 1,
+        "chunk_count": 1,
+        "previous_version": null,
+        "doc_key": "demo/policies/travel"
+      }
+    ],
+    "registry": {
+      "status": "active",
+      "version": 1,
+      "chunk_count": 1,
+      "classification": "internal",
+      "history_len": 1
+    },
+    "store_count": 1,
+    "chunk_ids": [
+      "demo/policies/travel#00:chunk:000"
+    ],
+    "chunk_classification": [
+      "internal"
+    ]
+  },
+  {
+    "step": "3. 正文更新",
+    "actions": {
+      "updated": 1
+    },
+    "action_detail": [
+      {
+        "action": "updated",
+        "version": 2,
+        "chunk_count": 1,
+        "previous_version": 1,
+        "doc_key": "demo/policies/travel"
+      }
+    ],
+    "registry": {
+      "status": "active",
+      "version": 2,
+      "chunk_count": 1,
+      "classification": "internal",
+      "history_len": 2
+    },
+    "store_count": 1,
+    "chunk_ids": [
+      "demo/policies/travel#00:chunk:000"
+    ],
+    "chunk_classification": [
+      "internal"
+    ]
+  },
+  {
+    "step": "4. 仅 ACL 变化",
+    "actions": {
+      "acl_updated": 1
+    },
+    "action_detail": [
+      {
+        "action": "acl_updated",
+        "version": 2,
+        "chunk_count": 1,
+        "previous_version": null,
+        "doc_key": "demo/policies/travel"
+      }
+    ],
+    "registry": {
+      "status": "active",
+      "version": 2,
+      "chunk_count": 1,
+      "classification": "confidential",
+      "history_len": 3
+    },
+    "store_count": 1,
+    "chunk_ids": [
+      "demo/policies/travel#00:chunk:000"
+    ],
+    "chunk_classification": [
+      "confidential"
+    ]
+  },
+  {
+    "step": "5. 软删除",
+    "actions": {},
+    "action_detail": [],
+    "registry": {
+      "status": "deleted",
+      "version": 2,
+      "chunk_count": 0,
+      "classification": "confidential",
+      "history_len": 4
+    },
+    "store_count": 0,
+    "chunk_ids": [],
+    "chunk_classification": []
+  },
+  {
+    "step": "6. 删除后重新入库",
+    "actions": {
+      "added": 1
+    },
+    "action_detail": [
+      {
+        "action": "added",
+        "version": 3,
+        "chunk_count": 1,
+        "previous_version": null,
+        "doc_key": "demo/policies/travel"
+      }
+    ],
+    "registry": {
+      "status": "active",
+      "version": 3,
+      "chunk_count": 1,
+      "classification": "confidential",
+      "history_len": 5
+    },
+    "store_count": 1,
+    "chunk_ids": [
+      "demo/policies/travel#00:chunk:000"
+    ],
+    "chunk_classification": [
+      "confidential"
+    ]
+  },
+  {
+    "step": "7. prune 移除清单外文档",
+    "actions": {},
+    "action_detail": [],
+    "registry": {
+      "status": "deleted",
+      "version": 3,
+      "chunk_count": 0,
+      "classification": "confidential",
+      "history_len": 6
+    },
+    "store_count": 0,
+    "chunk_ids": [],
+    "chunk_classification": []
+  },
+  {
+    "step": "8. 全量重建",
+    "actions": {
+      "added": 1
+    },
+    "action_detail": [
+      {
+        "action": "added",
+        "version": 1,
+        "chunk_count": 1,
+        "previous_version": null,
+        "doc_key": "demo/policies/travel"
+      }
+    ],
+    "registry": {
+      "status": "active",
+      "version": 1,
+      "chunk_count": 1,
+      "classification": "confidential",
+      "history_len": 1
+    },
+    "store_count": 1,
+    "chunk_ids": [
+      "demo/policies/travel#00:chunk:000"
+    ],
+    "chunk_classification": [
+      "confidential"
+    ]
+  }
+]

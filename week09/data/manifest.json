@@ -1,0 +1,132 @@
+[
+  {
+    "path": "data/corpus/acme/policies/leave.md",
+    "tenant": "acme",
+    "kb": "policies",
+    "doc_key": "acme/policies/leave",
+    "title": "年假与请假制度",
+    "category": "制度",
+    "classification": "internal",
+    "owner_department": "hr"
+  },
+  {
+    "path": "data/corpus/acme/policies/expense.md",
+    "tenant": "acme",
+    "kb": "policies",
+    "doc_key": "acme/policies/expense",
+    "title": "差旅报销制度",
+    "category": "制度",
+    "classification": "internal",
+    "owner_department": "finance"
+  },
+  {
+    "path": "data/corpus/acme/policies/salary_band.md",
+    "tenant": "acme",
+    "kb": "policies",
+    "doc_key": "acme/policies/salary_band",
+    "title": "薪酬带宽与调薪规则",
+    "category": "制度",
+    "classification": "confidential",
+    "owner_department": "hr",
+    "allowed_departments": ["hr", "finance"],
+    "allowed_roles": ["compliance"]
+  },
+  {
+    "path": "data/corpus/acme/policies/security_policy.md",
+    "tenant": "acme",
+    "kb": "policies",
+    "doc_key": "acme/policies/security_policy",
+    "title": "信息安全规范",
+    "category": "制度",
+    "classification": "confidential",
+    "owner_department": "legal",
+    "allowed_departments": ["engineering", "legal"]
+  },
+  {
+    "path": "data/corpus/acme/policies/ma_plan.md",
+    "tenant": "acme",
+    "kb": "policies",
+    "doc_key": "acme/policies/ma_plan",
+    "title": "Project Falcon 并购计划",
+    "category": "并购",
+    "classification": "secret",
+    "owner_department": "legal",
+    "allowed_users": ["frank"],
+    "allowed_roles": ["admin"]
+  },
+  {
+    "path": "data/corpus/acme/policies/apollo_budget.md",
+    "tenant": "acme",
+    "kb": "policies",
+    "doc_key": "acme/policies/apollo_budget",
+    "title": "Apollo 项目预算说明",
+    "category": "预算",
+    "classification": "confidential",
+    "owner_department": "engineering",
+    "allowed_departments": ["engineering"],
+    "allowed_roles": ["finance"]
+  },
+  {
+    "path": "data/corpus/acme/projects/apollo.md",
+    "tenant": "acme",
+    "kb": "projects",
+    "doc_key": "acme/projects/apollo",
+    "title": "Apollo 项目周报",
+    "category": "项目",
+    "classification": "internal",
+    "owner_department": "engineering"
+  },
+  {
+    "path": "data/corpus/acme/projects/titan.md",
+    "tenant": "acme",
+    "kb": "projects",
+    "doc_key": "acme/projects/titan",
+    "title": "Titan 项目风险清单",
+    "category": "项目",
+    "classification": "confidential",
+    "owner_department": "engineering",
+    "allowed_users": ["alice", "frank"]
+  },
+  {
+    "path": "data/corpus/acme/products/widget_spec.md",
+    "tenant": "acme",
+    "kb": "products",
+    "doc_key": "acme/products/widget_spec",
+    "title": "Widget 产品规格",
+    "category": "产品",
+    "classification": "public",
+    "owner_department": "engineering"
+  },
+  {
+    "path": "data/corpus/acme/products/roadmap.md",
+    "tenant": "acme",
+    "kb": "products",
+    "doc_key": "acme/products/roadmap",
+    "title": "2027 产品路线图",
+    "category": "产品",
+    "classification": "confidential",
+    "owner_department": "engineering",
+    "allowed_roles": ["compliance"]
+  },
+  {
+    "path": "data/corpus/globex/policies/remote.md",
+    "tenant": "globex",
+    "kb": "policies",
+    "doc_key": "globex/policies/remote",
+    "title": "Globex 远程办公政策",
+    "category": "制度",
+    "classification": "internal",
+    "owner_department": "ops"
+  },
+  {
+    "path": "data/corpus/globex/research/secret_lab.md",
+    "tenant": "globex",
+    "kb": "research",
+    "doc_key": "globex/research/secret_lab",
+    "title": "Project Helix 机密研究",
+    "category": "研究",
+    "classification": "secret",
+    "owner_department": "research",
+    "allowed_users": ["grace"]
+  }
+]

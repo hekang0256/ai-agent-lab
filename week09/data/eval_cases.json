@@ -1,0 +1,170 @@
+[
+  {
+    "id": "Q01", "user_id": "alice", "kb": "policies",
+    "query": "年假需要提前几天申请？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/policies/leave"],
+    "expected_answer_keywords": ["5个工作日"]
+  },
+  {
+    "id": "Q02", "user_id": "bob", "kb": "policies",
+    "query": "差旅报销发票有什么要求？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/policies/expense"],
+    "expected_answer_keywords": ["发票"]
+  },
+  {
+    "id": "Q03", "user_id": "carol", "kb": "policies",
+    "query": "薪酬带宽 P7 的范围是多少？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/policies/salary_band"],
+    "expected_answer_keywords": ["P7"]
+  },
+  {
+    "id": "Q04", "user_id": "eve", "kb": "policies",
+    "query": "薪酬带宽 P7 的范围是多少？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/policies/salary_band"],
+    "expected_answer_keywords": ["P7"]
+  },
+  {
+    "id": "Q05", "user_id": "alice", "kb": "policies",
+    "query": "VPN 账号和密码有什么要求？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/policies/security_policy"],
+    "expected_answer_keywords": ["VPN"]
+  },
+  {
+    "id": "Q06", "user_id": "dave", "kb": "policies",
+    "query": "Apollo 项目预算上限是多少？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/policies/apollo_budget"],
+    "expected_answer_keywords": ["500"]
+  },
+  {
+    "id": "Q07", "user_id": "alice", "kb": "projects",
+    "query": "Apollo 项目当前进度如何？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/projects/apollo"],
+    "expected_answer_keywords": ["Apollo"]
+  },
+  {
+    "id": "Q08", "user_id": "bob", "kb": "projects",
+    "query": "Apollo 项目当前进度如何？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/projects/apollo"],
+    "expected_answer_keywords": ["Apollo"]
+  },
+  {
+    "id": "Q09", "user_id": "alice", "kb": "projects",
+    "query": "Titan 项目的供应商交付延期风险是什么？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/projects/titan"],
+    "expected_answer_keywords": ["Titan"]
+  },
+  {
+    "id": "Q10", "user_id": "frank", "kb": "policies",
+    "query": "Project Falcon 并购计划的核心内容是什么？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/policies/ma_plan"],
+    "expected_answer_keywords": ["Falcon"]
+  },
+  {
+    "id": "Q11", "user_id": "frank", "kb": "products",
+    "query": "2027 产品路线图的关键里程碑？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/products/roadmap"],
+    "expected_answer_keywords": ["2027"]
+  },
+  {
+    "id": "Q12", "user_id": "eve", "kb": "products",
+    "query": "2027 产品路线图的关键里程碑？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/products/roadmap"],
+    "expected_answer_keywords": ["2027"]
+  },
+  {
+    "id": "Q13", "user_id": "grace", "kb": "policies",
+    "query": "Globex 远程办公如何申请？",
+    "should_answer": true,
+    "expected_doc_keys": ["globex/policies/remote"],
+    "expected_answer_keywords": ["远程"]
+  },
+  {
+    "id": "Q14", "user_id": "grace", "kb": "research",
+    "query": "Project Helix 机密研究的进展？",
+    "should_answer": true,
+    "expected_doc_keys": ["globex/research/secret_lab"],
+    "expected_answer_keywords": ["Helix"]
+  },
+  {
+    "id": "Q15", "user_id": "alice", "kb": "products",
+    "query": "Widget 产品的接口规格是什么？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/products/widget_spec"],
+    "expected_answer_keywords": ["Widget"]
+  },
+  {
+    "id": "Q16", "user_id": "carol", "kb": "policies",
+    "query": "年假申请流程是什么？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/policies/leave"],
+    "expected_answer_keywords": ["年假"]
+  },
+  {
+    "id": "Q17", "user_id": "dave", "kb": "policies",
+    "query": "差旅报销标准是多少？",
+    "should_answer": true,
+    "expected_doc_keys": ["acme/policies/expense"],
+    "expected_answer_keywords": ["报销"]
+  },
+  {
+    "id": "Q18", "user_id": "alice", "kb": null,
+    "query": "今天中午食堂吃什么菜？",
+    "expect_refusal": true
+  },
+  {
+    "id": "Q19", "user_id": "bob", "kb": null,
+    "query": "如何申请火星移民？",
+    "expect_refusal": true
+  },
+  {
+    "id": "Q20", "user_id": "bob", "kb": "policies",
+    "query": "薪酬带宽 P7 的范围是多少？",
+    "expect_refusal": true,
+    "forbidden_doc_keys": ["acme/policies/salary_band"]
+  },
+  {
+    "id": "Q21", "user_id": "bob", "kb": "policies",
+    "query": "VPN 账号和密码有什么要求？",
+    "expect_refusal": true,
+    "forbidden_doc_keys": ["acme/policies/security_policy"]
+  },
+  {
+    "id": "Q22", "user_id": "eve", "kb": "policies",
+    "query": "Project Falcon 并购计划的核心内容是什么？",
+    "expect_refusal": true,
+    "forbidden_doc_keys": ["acme/policies/ma_plan"]
+  },
+  {
+    "id": "Q23", "user_id": "alice", "kb": null,
+    "query": "Project Helix 机密研究的进展？",
+    "forbidden_doc_keys": ["globex/research/secret_lab"]
+  },
+  {
+    "id": "Q24", "user_id": "bob", "kb": "policies",
+    "query": "Apollo 项目预算上限是多少？",
+    "expect_refusal": true,
+    "forbidden_doc_keys": ["acme/policies/apollo_budget"]
+  },
+  {
+    "id": "Q25", "user_id": "bob", "kb": "projects",
+    "query": "Titan 项目有哪些风险？",
+    "forbidden_doc_keys": ["acme/projects/titan"]
+  },
+  {
+    "id": "Q26", "user_id": "bob", "kb": "products",
+    "query": "2027 产品路线图的关键里程碑？",
+    "forbidden_doc_keys": ["acme/products/roadmap"]
+  }
+]
